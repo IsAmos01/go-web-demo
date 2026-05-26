@@ -1,0 +1,32 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build output
+/build/
+/bin/
+
+# Logs
+/logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go
+/vendor/
+
+# Config with secrets (keep template, ignore actual)
+# configs/config.yaml
+
+# Swagger generated docs (optional, can regenerate)
+# /docs/
